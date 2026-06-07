@@ -1,0 +1,14 @@
+{
+  "name": "blackjack-automation",
+  "version": "1.0.0",
+  "description": "Automated blackjack game using Stake.ac API",
+  "main": "index.js",
+  "scripts": {
+    "test-tokens": "node test-tokens.js",
+    "demo": "node demo.js",
+    "play": "node play.js"
+  },
+  "dependencies": {
+    "axios": "^1.17.0"
+  }
+}
